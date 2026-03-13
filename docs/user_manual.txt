@@ -1,0 +1,134 @@
+STUDENT MARKS MANAGEMENT SYSTEM - USER MANUAL
+=============================================
+
+TABLE OF CONTENTS
+-----------------
+1. Introduction
+2. Installation
+3. Getting Started
+4. Features Guide
+5. Troubleshooting
+6. FAQs
+
+1. INTRODUCTION
+---------------
+The Student Marks Management System is a comprehensive Python-based 
+application designed to help educational institutions manage student 
+academic records efficiently. The system provides features for adding, 
+viewing, updating, and analyzing student performance data.
+
+2. INSTALLATION
+---------------
+Requirements:
+- Python 3.6 or higher
+- No external dependencies required
+
+Steps:
+1. Download the project files
+2. Extract to a folder of your choice
+3. Open terminal/command prompt in that folder
+4. Run: python main.py
+
+3. GETTING STARTED
+------------------
+When you first run the application, you'll see the main menu with 
+9 options. Navigate using numbers 1-9.
+
+First-time users should:
+1. Add sample students using option 1
+2. View all students using option 2
+3. Explore other features
+
+4. FEATURES GUIDE
+-----------------
+
+4.1 Add New Student
+- Enter roll number (must be unique)
+- Enter student name
+- Enter marks for 5 subjects (0-100)
+- System automatically calculates:
+  * Total marks
+  * Percentage
+  * Grade (A+, A, B, C, D, F)
+
+4.2 View All Students
+- Displays all student records in a table format
+- Shows roll number, name, total, percentage, and grade
+
+4.3 Search Student
+Search by:
+- Roll number (exact match)
+- Name (partial match)
+- Grade (all students with specific grade)
+
+4.4 Update Student Marks
+- Enter roll number of student to update
+- View current marks
+- Enter new marks for all subjects
+- System recalculates percentage and grade
+
+4.5 Delete Student Record
+- Enter roll number to delete
+- Confirm deletion
+- Record is permanently removed
+
+4.6 Class Statistics
+Shows:
+- Total number of students
+- Class average percentage
+- Highest and lowest scores
+- Subject-wise averages
+- Grade distribution
+
+4.7 Top Performers
+- Displays top 5 students by percentage
+- Shows rankings with medals (🥇, 🥈, 🥉)
+
+4.8 Grade Report
+- Comprehensive report with:
+  * Grade distribution chart
+  * Pass/fail statistics
+  * Export option to text file
+
+4.9 Exit
+- Saves data automatically
+- Exits the application
+
+5. TROUBLESHOOTING
+------------------
+Common Issues:
+
+Issue: "File not found" error
+Solution: Ensure you have write permissions in the directory
+
+Issue: Data not saving
+Solution: Check if students_data.json is writable
+
+Issue: Invalid input messages
+Solution: Follow the input format guidelines:
+- Roll number: Positive integer
+- Name: Letters and spaces only
+- Marks: Numbers between 0-100
+
+6. FAQs
+-------
+Q: Can I import data from Excel?
+A: Yes, export to CSV format and import back
+
+Q: Is data automatically saved?
+A: Yes, after every add/update/delete operation
+
+Q: Can I use this on multiple computers?
+A: Yes, just copy the data file along with the program
+
+Q: How many students can I store?
+A: Unlimited, limited only by your computer's memory
+
+SUPPORT
+-------
+For issues or questions, contact:
+Email: your.email@example.com
+GitHub: https://github.com/yourusername/student-marks-management
+
+Version: 2.0.0
+Last Updated: February 2025

@@ -1,0 +1,19 @@
+{
+    "2": {
+        "name": "Ganesh",
+        "email": null,
+        "contact": "8919020556",
+        "marks": [
+            34.0,
+            34.0,
+            3.0,
+            3.0,
+            3.0
+        ],
+        "total": 77.0,
+        "percentage": 15.4,
+        "grade": "F",
+        "registration_date": "2026-03-13 20:42:05",
+        "status": "Active"
+    }
+}
